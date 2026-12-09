@@ -1,4 +1,4 @@
-**Proje Yazarı:** hasan - ali 
+**Proje Yazarı:** HASAN-ALİ 
 # Kod-Asistan v0.1
 
 ## Projenin Amacı
